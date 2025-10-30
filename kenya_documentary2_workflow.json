@@ -1,9 +1,9 @@
 {
   "name": "Kenya Documentary Series Upload Workflow",
-  "id": "placeholder-workflow-id",
+  "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
   "nodes": [
     {
-      "id": "node-cron-trigger-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "Cron Trigger",
       "type": "n8n-nodes-base.cron",
       "typeVersion": 1,
@@ -22,7 +22,7 @@
       }
     },
     {
-      "id": "node-get­script-file-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "Get Script File",
       "type": "n8n-nodes-base.googleDrive",
       "typeVersion": 1,
@@ -33,7 +33,7 @@
       }
     },
     {
-      "id": "node-generate-voice-over-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "Generate Voice-Over",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 1,
@@ -50,7 +50,7 @@
       }
     },
     {
-      "id": "node-generate-animation-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "Generate Animation",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 1,
@@ -69,7 +69,7 @@
       }
     },
     {
-      "id": "node-download-video-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "Download Video",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 1,
@@ -83,7 +83,7 @@
       }
     },
     {
-      "id": "node-youtube-upload-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "YouTube Upload",
       "type": "n8n-nodes-base.youtube",
       "typeVersion": 1,
@@ -100,7 +100,7 @@
       }
     },
     {
-      "id": "node-update-log-sheet-1",
+      "id": "e4a1f7f8-3b5d-4c12-9d8a-f02b16d9b6c4",
       "name": "Update Log Sheet",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 1,
